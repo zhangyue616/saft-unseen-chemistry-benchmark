@@ -1,0 +1,280 @@
+{
+  "parent_s0": {
+    "n_scans": 115,
+    "n_molecules": 112,
+    "scan_barrier_mae_kcal_mol": 0.281296,
+    "scan_above_1_kcal": 2,
+    "mol_above_1_kcal": 2,
+    "mol_above_1_fraction": 0.017857,
+    "mol_definite_flips": 4,
+    "mol_mean_max_barrier_err_kcal_mol": 0.277894,
+    "scan_tied_minima_count": 70,
+    "scan_ambiguous_basin_count": 66,
+    "species_scan_mae_kcal_mol": {
+      "F": {
+        "n_scans": 30,
+        "mae_kcal_mol": 0.249006
+      },
+      "Cl": {
+        "n_scans": 20,
+        "mae_kcal_mol": 0.314723
+      },
+      "S": {
+        "n_scans": 68,
+        "mae_kcal_mol": 0.288049
+      }
+    }
+  },
+  "spice_e75_2seed": {
+    "naive_e75": {
+      "s0": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.892222,
+        "scan_above_1_kcal": 35,
+        "mol_above_1_kcal": 35,
+        "mol_above_1_fraction": 0.3125,
+        "mol_definite_flips": 30,
+        "mol_mean_max_barrier_err_kcal_mol": 0.901579,
+        "scan_tied_minima_count": 55,
+        "scan_ambiguous_basin_count": 48,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.921757
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.957225
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.870491
+          }
+        }
+      },
+      "s1": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.899172,
+        "scan_above_1_kcal": 35,
+        "mol_above_1_kcal": 35,
+        "mol_above_1_fraction": 0.3125,
+        "mol_definite_flips": 30,
+        "mol_mean_max_barrier_err_kcal_mol": 0.909319,
+        "scan_tied_minima_count": 53,
+        "scan_ambiguous_basin_count": 44,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.918046
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.958351
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.881067
+          }
+        }
+      },
+      "mean_mol_above_1_kcal": 35.0,
+      "mean_scan_barrier_mae_kcal_mol": 0.895697,
+      "mean_mol_definite_flips": 30.0,
+      "mean_species_mae_kcal_mol": {
+        "F": 0.919902,
+        "Cl": 0.957788,
+        "S": 0.875779
+      }
+    },
+    "wd0_e75": {
+      "s0": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.868671,
+        "scan_above_1_kcal": 38,
+        "mol_above_1_kcal": 36,
+        "mol_above_1_fraction": 0.321429,
+        "mol_definite_flips": 25,
+        "mol_mean_max_barrier_err_kcal_mol": 0.859444,
+        "scan_tied_minima_count": 59,
+        "scan_ambiguous_basin_count": 52,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.791982
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.735042
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.925021
+          }
+        }
+      },
+      "s1": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.868475,
+        "scan_above_1_kcal": 39,
+        "mol_above_1_kcal": 37,
+        "mol_above_1_fraction": 0.330357,
+        "mol_definite_flips": 27,
+        "mol_mean_max_barrier_err_kcal_mol": 0.860248,
+        "scan_tied_minima_count": 56,
+        "scan_ambiguous_basin_count": 48,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.804744
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.742924
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.918397
+          }
+        }
+      },
+      "mean_mol_above_1_kcal": 36.5,
+      "mean_scan_barrier_mae_kcal_mol": 0.868573,
+      "mean_mol_definite_flips": 26.0,
+      "mean_species_mae_kcal_mol": {
+        "F": 0.798363,
+        "Cl": 0.738983,
+        "S": 0.921709
+      }
+    },
+    "l2sp_e75": {
+      "s0": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.903161,
+        "scan_above_1_kcal": 47,
+        "mol_above_1_kcal": 45,
+        "mol_above_1_fraction": 0.401786,
+        "mol_definite_flips": 25,
+        "mol_mean_max_barrier_err_kcal_mol": 0.89908,
+        "scan_tied_minima_count": 57,
+        "scan_ambiguous_basin_count": 54,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.855605
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.777831
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.938722
+          }
+        }
+      },
+      "s1": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.901692,
+        "scan_above_1_kcal": 46,
+        "mol_above_1_kcal": 44,
+        "mol_above_1_fraction": 0.392857,
+        "mol_definite_flips": 25,
+        "mol_mean_max_barrier_err_kcal_mol": 0.899382,
+        "scan_tied_minima_count": 55,
+        "scan_ambiguous_basin_count": 51,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.870619
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.784587
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.929283
+          }
+        }
+      },
+      "mean_mol_above_1_kcal": 44.5,
+      "mean_scan_barrier_mae_kcal_mol": 0.902427,
+      "mean_mol_definite_flips": 25.0,
+      "mean_species_mae_kcal_mol": {
+        "F": 0.863112,
+        "Cl": 0.781209,
+        "S": 0.934002
+      }
+    },
+    "saft_anchor_e75": {
+      "s0": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.273589,
+        "scan_above_1_kcal": 2,
+        "mol_above_1_kcal": 2,
+        "mol_above_1_fraction": 0.017857,
+        "mol_definite_flips": 7,
+        "mol_mean_max_barrier_err_kcal_mol": 0.271589,
+        "scan_tied_minima_count": 68,
+        "scan_ambiguous_basin_count": 61,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.273775
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.355685
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.248727
+          }
+        }
+      },
+      "s1": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.27318,
+        "scan_above_1_kcal": 2,
+        "mol_above_1_kcal": 2,
+        "mol_above_1_fraction": 0.017857,
+        "mol_definite_flips": 6,
+        "mol_mean_max_barrier_err_kcal_mol": 0.270767,
+        "scan_tied_minima_count": 69,
+        "scan_ambiguous_basin_count": 64,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.267769
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.335417
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.256647
+          }
+        }
+      },
+      "mean_mol_above_1_kcal": 2.0,
+      "mean_scan_barrier_mae_kcal_mol": 0.273385,
+      "mean_mol_definite_flips": 6.5,
+      "mean_species_mae_kcal_mol": {
+        "F": 0.270772,
+        "Cl": 0.345551,
+        "S": 0.252687
+      }
+    }
+  },
+  "protocol_note": "Two-seed single-graph CUDA FP32 evaluation across all 115 scans (112 unique molecules); compare with torsion_fp32_vs_fp64_precision.json for the controlled 2x2 FP32/FP64 x batch=1/batch=8 precision grid.",
+  "evaluation_protocol": "Single-conformer (batch_size = 1) evaluation via ASE MACECalculator (compute_force=True) in IEEE binary32 on CUDA across parent MACE-OFF23 and both independent SPICE training seeds (s0, s1) at epoch 75."
+}

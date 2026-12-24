@@ -1,0 +1,16 @@
+# Pinned top-level package versions for the primary training, verification, and phonon environment (Python 3.11)
+# Matches the frozen MACE-MP-0b3 / MACE-OFF23 / MACE-MPA-0, SevenNet-0, and CHGNet runs (`e3nn==0.4.4`).
+# Note: MatterSim (`mattersim==1.2.0`) requires `e3nn>=0.5.0` (`e3nn==0.6.0`) and is installed in a separate isolated virtual environment when inspecting live MatterSim modules.
+numpy==2.4.6
+scipy==1.17.1
+torch==2.11.0
+ase==3.29.0
+safetensors==0.8.0
+e3nn==0.4.4
+mace-torch==0.3.16
+chgnet==0.4.2
+sevenn==0.10.4
+phonopy==4.11.0
+spglib==2.8.0
+pymatgen==2026.10.24
+h5py==3.16.0

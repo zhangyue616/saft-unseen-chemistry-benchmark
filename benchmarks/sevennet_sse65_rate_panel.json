@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "evaluation_device": "CPU",
+  "paths_per_condition": 65,
+  "hosts": 20,
+  "images": 341,
+  "conditions": {
+    "e75_coupled": {
+      "expected_paths": 65,
+      "completed_paths": 65,
+      "images": 341,
+      "hosts": 20,
+      "forward_barrier_MAE_eV": 0.21468257505048183,
+      "pooled_force_RMSE_eV_A": 0.24743572109231943,
+      "DFT_peak_force_RMSE_eV_A": 0.26502405980837773,
+      "tangent_force_RMSE_eV_A": 0.2401359946043613,
+      "median_absolute_log_fold_300K": 5.254880130056565,
+      "geometric_median_fold_bias_300K": 191.49852956061338
+    },
+    "e75_wd0": {
+      "expected_paths": 65,
+      "completed_paths": 65,
+      "images": 341,
+      "hosts": 20,
+      "forward_barrier_MAE_eV": 0.04067529515444335,
+      "pooled_force_RMSE_eV_A": 0.08146537459770761,
+      "DFT_peak_force_RMSE_eV_A": 0.0826295953124921,
+      "tangent_force_RMSE_eV_A": 0.04691757851345324,
+      "median_absolute_log_fold_300K": 0.9277806859002238,
+      "geometric_median_fold_bias_300K": 2.528890542727919
+    },
+    "e15_coupled": {
+      "expected_paths": 65,
+      "completed_paths": 65,
+      "images": 341,
+      "hosts": 20,
+      "forward_barrier_MAE_eV": 0.10214945944230618,
+      "pooled_force_RMSE_eV_A": 0.3384224114499546,
+      "DFT_peak_force_RMSE_eV_A": 0.3324619568439783,
+      "tangent_force_RMSE_eV_A": 0.11319615498524375,
+      "median_absolute_log_fold_300K": 2.7482421618506416,
+      "geometric_median_fold_bias_300K": 15.61515882277779
+    },
+    "e15_wd0": {
+      "expected_paths": 65,
+      "completed_paths": 65,
+      "images": 341,
+      "hosts": 20,
+      "forward_barrier_MAE_eV": 0.037001939864181675,
+      "pooled_force_RMSE_eV_A": 0.05692361162948254,
+      "DFT_peak_force_RMSE_eV_A": 0.056615225296151976,
+      "tangent_force_RMSE_eV_A": 0.044099645253842794,
+      "median_absolute_log_fold_300K": 0.8801748547211904,
+      "geometric_median_fold_bias_300K": 2.411321300470975
+    }
+  },
+  "evaluation_device_note": "Dedicated CPU FP32 force-decomposition and rate panel across all 65 frozen solid-electrolyte paths."
+}

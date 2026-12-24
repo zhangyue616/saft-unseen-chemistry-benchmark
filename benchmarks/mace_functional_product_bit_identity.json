@@ -1,0 +1,2281 @@
+{
+  "scope": "Paired PBE/r2SCAN MACE-MP-0b3 controlled coupled-Adam runs. Element-indexed product tensors only. Number of unequal terminal FP32 bit patterns across label tracks.",
+  "rows": [
+    {
+      "key": "0/1/e1e51eb561a68a979e95affdd38dacacbdfd12ad8c3842081fc8420ed7745e88/683b2a84540cd5671b9f8318546dacd403deee61017cda8327c53bf655be9ead",
+      "seed": 0,
+      "epoch": 1,
+      "steps": 462,
+      "pbe": "fp32_mp0b3_pbe_naive_s0:epoch_1",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s0:epoch_1",
+      "pbe_sha256": "e1e51eb561a68a979e95affdd38dacacbdfd12ad8c3842081fc8420ed7745e88",
+      "r2scan_sha256": "683b2a84540cd5671b9f8318546dacd403deee61017cda8327c53bf655be9ead",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.014931946992874146
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.014455284923315048
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.01569916121661663
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.043919242918491364
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.03913787566125393
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.04257761314511299
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2503,
+            "max_absolute_difference": 0.04609636031091213
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.014778554439544678
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14240,
+            "max_absolute_difference": 0.03991149924695492
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72423,
+          "max_absolute_difference": 0.04609636031091213
+        }
+      }
+    },
+    {
+      "key": "0/5/7d272ef2aaf42feede8049f7f3aec233503406b60b40bd5dff4d43910d72ba18/1a4b20b36c2baa1af4ed611df5f072b21626b26d6309e3ac29f4c1542b0ef726",
+      "seed": 0,
+      "epoch": 5,
+      "steps": 2310,
+      "pbe": "fp32_mp0b3_pbe_naive_s0:epoch_5",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s0:epoch_5",
+      "pbe_sha256": "7d272ef2aaf42feede8049f7f3aec233503406b60b40bd5dff4d43910d72ba18",
+      "r2scan_sha256": "1a4b20b36c2baa1af4ed611df5f072b21626b26d6309e3ac29f4c1542b0ef726",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.053828202188014984
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.028936057584360242
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.05952369421720505
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.10566508024930954
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.08741598948836327
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.1052856333553791
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2497,
+            "max_absolute_difference": 0.16941586136817932
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.033712923526763916
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14228,
+            "max_absolute_difference": 0.16046233475208282
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72405,
+          "max_absolute_difference": 0.16941586136817932
+        }
+      }
+    },
+    {
+      "key": "0/15/59ce32a6c730ae269f35cf116085f287ef0b737b0d20d3acf1b606f339db264c/c7aefdfb2dd3df99f9dceac3f9803317b1e438add9507dd025106942f601855e",
+      "seed": 0,
+      "epoch": 15,
+      "steps": 6930,
+      "pbe": "fp32_mp0b3_pbe_naive_s0:epoch_15",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s0:epoch_15",
+      "pbe_sha256": "59ce32a6c730ae269f35cf116085f287ef0b737b0d20d3acf1b606f339db264c",
+      "r2scan_sha256": "c7aefdfb2dd3df99f9dceac3f9803317b1e438add9507dd025106942f601855e",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.08292563259601593
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.1173018105328083
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.12978630512952805
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.2589891850948334
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.22277335077524185
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.2415788769721985
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2495,
+            "max_absolute_difference": 0.291010819375515
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.07199990749359131
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14219,
+            "max_absolute_difference": 0.4360124319791794
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72394,
+          "max_absolute_difference": 0.4360124319791794
+        }
+      }
+    },
+    {
+      "key": "0/45/f415fb5b1887b613550b2a219dd63b0fe7cbb8d139d7843e03d49d7491eab569/4a23e36b9f4c9b11a55723b1d4c68b239de0794b4d9a945dafdf0e4ed8cd7481",
+      "seed": 0,
+      "epoch": 45,
+      "steps": 20790,
+      "pbe": "fp32_mp0b3_pbe_naive_s0:epoch_45",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s0:epoch_45",
+      "pbe_sha256": "f415fb5b1887b613550b2a219dd63b0fe7cbb8d139d7843e03d49d7491eab569",
+      "r2scan_sha256": "4a23e36b9f4c9b11a55723b1d4c68b239de0794b4d9a945dafdf0e4ed8cd7481",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.14848818629980087
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.20190466195344925
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.2113237902522087
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.5444421619176865
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.48533062636852264
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.5033268928527832
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2495,
+            "max_absolute_difference": 0.48675645887851715
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.11298754811286926
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14217,
+            "max_absolute_difference": 0.8209823071956635
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72392,
+          "max_absolute_difference": 0.8209823071956635
+        }
+      }
+    },
+    {
+      "key": "0/75/c9c5691539b7fe7bc379bae7d1be9ee67325a57850d1d307d71f7f6a5d84baee/4fb4f8ea44ea6f25e20b8ac081098a6bf6ce35bae1d181b7d90b7c9e038e9e19",
+      "seed": 0,
+      "epoch": 75,
+      "steps": 34650,
+      "pbe": "fp32_mp0b3_pbe_naive_s0:epoch_75",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s0:epoch_75",
+      "pbe_sha256": "c9c5691539b7fe7bc379bae7d1be9ee67325a57850d1d307d71f7f6a5d84baee",
+      "r2scan_sha256": "4fb4f8ea44ea6f25e20b8ac081098a6bf6ce35bae1d181b7d90b7c9e038e9e19",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.22025366127490997
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.31123223900794983
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.29647693783044815
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.7661425471305847
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.6864196062088013
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.7162010669708252
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2495,
+            "max_absolute_difference": 0.6017375737428665
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.14264470152556896
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14218,
+            "max_absolute_difference": 1.0253868699073792
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72393,
+          "max_absolute_difference": 1.0253868699073792
+        }
+      }
+    },
+    {
+      "key": "1/1/3c0f5566190707854bf87ec2f6d1b99a1b96f54fb0be998a65fb80466d722016/e2c0adbd261b198ef2aa9f79df9bcc6df2ebeaae0bc500973de9146b74e1b611",
+      "seed": 1,
+      "epoch": 1,
+      "steps": 462,
+      "pbe": "fp32_mp0b3_pbe_naive_s1:epoch_1",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s1:epoch_1",
+      "pbe_sha256": "3c0f5566190707854bf87ec2f6d1b99a1b96f54fb0be998a65fb80466d722016",
+      "r2scan_sha256": "e2c0adbd261b198ef2aa9f79df9bcc6df2ebeaae0bc500973de9146b74e1b611",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.013796061277389526
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.01277989149093628
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.014737683348357677
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.039246637374162674
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.05360616743564606
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.039040787145495415
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2502,
+            "max_absolute_difference": 0.0323860477656126
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.012335121631622314
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14247,
+            "max_absolute_difference": 0.02948617748916149
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72429,
+          "max_absolute_difference": 0.05360616743564606
+        }
+      }
+    },
+    {
+      "key": "1/5/a1fb775163cb9638de87908876dc191b3e3acac75c8fc5a5b4697ab248fba8d2/93f4264976d98366c16c83c75f4c6923a1d3f9040a76595f244824fff7826491",
+      "seed": 1,
+      "epoch": 5,
+      "steps": 2310,
+      "pbe": "fp32_mp0b3_pbe_naive_s1:epoch_5",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s1:epoch_5",
+      "pbe_sha256": "a1fb775163cb9638de87908876dc191b3e3acac75c8fc5a5b4697ab248fba8d2",
+      "r2scan_sha256": "93f4264976d98366c16c83c75f4c6923a1d3f9040a76595f244824fff7826491",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.05022712051868439
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.038411617279052734
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.059811703860759735
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.10233309864997864
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.1854371801018715
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.13411153107881546
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2497,
+            "max_absolute_difference": 0.1718917079269886
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.03557458519935608
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14232,
+            "max_absolute_difference": 0.16331079974770546
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72409,
+          "max_absolute_difference": 0.1854371801018715
+        }
+      }
+    },
+    {
+      "key": "1/15/a1938725710ab7ab526313f0c788deeb17a07a191b9b580d518e556570ba834c/b162c20f2491609c71d3648a404087512244c17ac964bd50f1f3e3e2c7e263ef",
+      "seed": 1,
+      "epoch": 15,
+      "steps": 6930,
+      "pbe": "fp32_mp0b3_pbe_naive_s1:epoch_15",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s1:epoch_15",
+      "pbe_sha256": "a1938725710ab7ab526313f0c788deeb17a07a191b9b580d518e556570ba834c",
+      "r2scan_sha256": "b162c20f2491609c71d3648a404087512244c17ac964bd50f1f3e3e2c7e263ef",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.09217679500579834
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.13721197843551636
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.18677470460534096
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.23636611551046371
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.3990487903356552
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.31278808414936066
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2495,
+            "max_absolute_difference": 0.35168152302503586
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.07324469089508057
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14219,
+            "max_absolute_difference": 0.37777072191238403
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72394,
+          "max_absolute_difference": 0.3990487903356552
+        }
+      }
+    },
+    {
+      "key": "1/45/5345555be11ed424222cb4fdcca88d717ee8500d9794f6c55fbe86ae84bda655/0badd63b59200d34e4116836331e709bd8efdba9bf080daf8113419dcd7f5ffa",
+      "seed": 1,
+      "epoch": 45,
+      "steps": 20790,
+      "pbe": "fp32_mp0b3_pbe_naive_s1:epoch_45",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s1:epoch_45",
+      "pbe_sha256": "5345555be11ed424222cb4fdcca88d717ee8500d9794f6c55fbe86ae84bda655",
+      "r2scan_sha256": "0badd63b59200d34e4116836331e709bd8efdba9bf080daf8113419dcd7f5ffa",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.15352803468704224
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.21402066200971603
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.23004434257745743
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.4966004192829132
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.7023224234580994
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.6423343122005463
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2495,
+            "max_absolute_difference": 0.4915018528699875
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.12715959548950195
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14219,
+            "max_absolute_difference": 0.7229158282279968
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72394,
+          "max_absolute_difference": 0.7229158282279968
+        }
+      }
+    },
+    {
+      "key": "1/75/0c227167f29a24665112a5ee027bf909fc9afda063ae0d8d0a70b064b39c1cd2/2f1f099c30b5ee24647f8b9c6e80d29169501735b4a131e27fec5886b2655fa4",
+      "seed": 1,
+      "epoch": 75,
+      "steps": 34650,
+      "pbe": "fp32_mp0b3_pbe_naive_s1:epoch_75",
+      "r2scan": "fp32_mp0b3_r2scan_naive_s1:epoch_75",
+      "pbe_sha256": "0c227167f29a24665112a5ee027bf909fc9afda063ae0d8d0a70b064b39c1cd2",
+      "r2scan_sha256": "2f1f099c30b5ee24647f8b9c6e80d29169501735b4a131e27fec5886b2655fa4",
+      "absent_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tensors": [
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2560,
+            "max_absolute_difference": 0.25290172174572945
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.3306044489145279
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14720,
+            "max_absolute_difference": 0.3234061673283577
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.0",
+          "absent": {
+            "n": 64512,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 3840,
+            "unequal_bits": 3840,
+            "max_absolute_difference": 0.6954859793186188
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.8381699919700623
+          }
+        },
+        {
+          "name": "products.0.symmetric_contractions.contractions.1.weights_max",
+          "absent": {
+            "n": 548352,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 32640,
+            "unequal_bits": 32640,
+            "max_absolute_difference": 0.8382935523986816
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.0",
+          "absent": {
+            "n": 43008,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 2560,
+            "unequal_bits": 2495,
+            "max_absolute_difference": 0.5041733533143997
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights.1",
+          "absent": {
+            "n": 10752,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 640,
+            "unequal_bits": 640,
+            "max_absolute_difference": 0.1588115096092224
+          }
+        },
+        {
+          "name": "products.1.symmetric_contractions.contractions.0.weights_max",
+          "absent": {
+            "n": 247296,
+            "unequal_bits": 0,
+            "max_absolute_difference": 0.0
+          },
+          "present": {
+            "n": 14720,
+            "unequal_bits": 14219,
+            "max_absolute_difference": 0.8447711765766144
+          }
+        }
+      ],
+      "totals": {
+        "absent": {
+          "n": 1225728,
+          "unequal_bits": 0,
+          "max_absolute_difference": 0.0
+        },
+        "present": {
+          "n": 72960,
+          "unequal_bits": 72394,
+          "max_absolute_difference": 0.8447711765766144
+        }
+      }
+    }
+  ],
+  "mace_symmetric_contraction_order": {
+    "weights_max": 3,
+    "weights.0": 2,
+    "weights.1": 1,
+    "note": "MACE Contraction builds self.weights in descending correlation order range(correlation, 0, -1): weights_max is nu=3, weights.0 is nu=2, and weights.1 is nu=1."
+  }
+}

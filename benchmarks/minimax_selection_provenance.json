@@ -1,0 +1,462 @@
+{
+  "schema": "minimax_single_setting_selection_provenance",
+  "calibration_cell": "MACE-MP-0b3 / PBE / seed 0 / epoch 75",
+  "selection_endpoints": [
+    "valid_force_MAE_eV_A",
+    "valid_energy_MAE_eV_atom",
+    "absent_force_MAE_eV_A",
+    "mixed_force_MAE_eV_A"
+  ],
+  "downstream_labels_used_for_selection": false,
+  "heldout150_used_for_selection": false,
+  "candidates_ranked": {
+    "l2sp": 4,
+    "saft": 7
+  },
+  "frozen_winners": {
+    "l2sp": {
+      "method": "l2sp_a0001",
+      "calibration_tag": "fp32_mp0b3_pbe_l2sp_a0001_s0",
+      "calibration_checkpoint_sha256": "8ab08d387b0eeda98c537f3e5437eafb35cb49227544b004a40b6fa6511a763b",
+      "max_ratio": 1.0554990884955995,
+      "mean_ratio": 1.0222376378340052,
+      "ratios_to_family_column_best": {
+        "valid_force_MAE_eV_A": 1.0,
+        "valid_energy_MAE_eV_atom": 1.0,
+        "absent_force_MAE_eV_A": 1.0334514628404217,
+        "mixed_force_MAE_eV_A": 1.0554990884955995
+      }
+    },
+    "saft": {
+      "method": "saft_anchor_l1",
+      "calibration_tag": "fp32_mp0b3_pbe_saft_anchor_l1_s0",
+      "calibration_checkpoint_sha256": "27b5685c0980919269415b50f9013d21a1ad1468268b397a618ef5737ad7df29",
+      "max_ratio": 1.070481068018486,
+      "mean_ratio": 1.0323975152924059,
+      "ratios_to_family_column_best": {
+        "valid_force_MAE_eV_A": 1.0,
+        "valid_energy_MAE_eV_atom": 1.001752964314726,
+        "absent_force_MAE_eV_A": 1.0573560288364112,
+        "mixed_force_MAE_eV_A": 1.070481068018486
+      }
+    }
+  },
+  "transferred_e75_checkpoints_count": 34,
+  "transferred_e75_checkpoints": [
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "calibration",
+      "architecture": "mp0b3",
+      "functional": "pbe",
+      "method": "l2sp_a0001",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "8ab08d387b0eeda98c537f3e5437eafb35cb49227544b004a40b6fa6511a763b"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "pbe",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "b5c5f0bb8edfe152835433aa329861b4594ab8f65d634da8cc425839819b1780"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "pbe",
+      "method": "l2sp_selected",
+      "seed": 2,
+      "epoch": 75,
+      "checkpoint_sha256": "33143980023dda1b1336a3eda575a4234448278b113dccc248ce08cc8f1880f5"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "calibration",
+      "architecture": "mp0b3",
+      "functional": "pbe",
+      "method": "saft_anchor_l1",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "27b5685c0980919269415b50f9013d21a1ad1468268b397a618ef5737ad7df29"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "pbe",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "2d66745cef4596b58be37b06815b4ace5f3780abd340833eabd45d16c0bb3b30"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "pbe",
+      "method": "saft_selected",
+      "seed": 2,
+      "epoch": 75,
+      "checkpoint_sha256": "310209e3e5f3bea9a431ebbe7bdf5255de3fa482293e44420d1303845e0d47db"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "r2scan",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "cc9b35cdeb89e69db27f99fbd89fe749b6da3a56d75b3f61276cf1132cfd11d8"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "r2scan",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "8a43c3700f3c4b6e02a5a19c467ea31479ba24af1959497559ca6e330919a54f"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "r2scan",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "264b2c96cfd178d29e9ab714159e04f337a3898eae29f8e10db37b6c1c7d4b82"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "mp0b3",
+      "functional": "r2scan",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "11a2aa715cd465eef41a1b81ce3d8dba08c66a6f5104b525c05923fda395ff22"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "pbe",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "0970312875b64dbd9b43cad6d00e834fa4cc16006cf971fc1d8cfd66b80e28a0"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "pbe",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "5bb897bc806f32a427d75c7f4338c1cf591af694ccf593deba5b91f9592fea48"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "pbe",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "32b31e351e0f3227dbfbb03d2cdb193267eb818a6e5d1eb57052ecc75306a5a3"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "pbe",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "6d0451b99961e5ba23f2e9bdc4282b76122be85a1050ab016bff7dcfd4763321"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "r2scan",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "1e99eb9cf965a96af6b80863dce679b138a381ef0758866cb063dbd6afef8174"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "r2scan",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "159f89517c654f16dfe917620471100ca74320a9fa399a81806e4233ee8bfdbc"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "r2scan",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "a59ec00c82f7333647d19cbeeb9ad1e0885cd1cd16eddf8382fce01bb5a1c4fb"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "chgnet",
+      "functional": "r2scan",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "632af66b2d5adc399439a92f9a1657bc3cec2f1506125014ecfd489bb8992495"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "pbe",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "31902f7602bdbdad1469ce7df9679b554ea076b25ce165ea82d9708ea01ad9c8"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "pbe",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "1e86889354d479f51fd2d3510a8838068698ac7a8263c88348f88b2076578b6f"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "pbe",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "58bc8bcc4a7d9a9be5bdc240e430c510076bc128c03016c6e9c06fb27dd5004b"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "pbe",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "2958bbaf4ed21379403991788f8d4e757fe93c0ec28767edf69b00b1f5a03bb3"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "r2scan",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "0144d4ebe40eea061a645ca56023f42dd03a6ce56ed852c60c1e33c4331abaf8"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "r2scan",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "4bfce4a230e3955cec9f444309964e36716416eb56967cecbcb9c14056de0008"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "r2scan",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "f55f2ed15e80ca8b9b7c24369be5632b3038464e48ff2f5cc9029dd97335b0cd"
+    },
+    {
+      "benchmark_group": "pareto_inorganic_heldout150",
+      "role": "transfer",
+      "architecture": "sevennet",
+      "functional": "r2scan",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "726b4b5ac0461107a0c3c5e1a5e9d6da7323ce8286bcb66fe119e2b87c491cd8"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "ani",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "eaabdc21e59405f5bbf4e218d293673459bb78ad07e52c7f141703fb6897ebe1"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "ani",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "18f39f56289a4eed8c61274e5fde06507dc5f350e51d1e22ba6b9543bb80b3fa"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "ani",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "39c8547aec78b717341a228d722158d6b84badcc060dc7d11bf1b57a087bc0f0"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "ani",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "460229d87f3e4398109701f48de24bc6ae14a231972fcee246a4adb98bb938a7"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "spice",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "07ebd7913e93cec6378586c8627aa4778cb7a51836cc333c74f51a1852a0aefe"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "spice",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "51e912343a7707522eaf9255a143ea230f6b378e85270bd511287ace420236c1"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "spice",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 75,
+      "checkpoint_sha256": "361c2d31132f1e83c2b34e7981fac24afb064af33bea9686cefea79aa4f89ea2"
+    },
+    {
+      "benchmark_group": "organic_pareto_transfer",
+      "role": "transfer",
+      "dataset": "spice",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 75,
+      "checkpoint_sha256": "00848d6a9fba257c83c0b270cc0381f873df9c06e077d40295937241d66231a7"
+    }
+  ],
+  "transferred_e15_organic_checkpoints_count": 8,
+  "transferred_e15_organic_checkpoints": [
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "ani",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 15,
+      "checkpoint_sha256": "63e68e955b28a7e99d711713a568d7ac38c421e644a95598f9c1ced31b58fc7c"
+    },
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "ani",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 15,
+      "checkpoint_sha256": "08014e59420a50be13335cb63e43ace00b387e4f4e3b25833f37d28d4c01ac1e"
+    },
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "ani",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 15,
+      "checkpoint_sha256": "32007a9085fe1f6f18cdcdb01beec86c261750aafb7e458277c015f3afb21dde"
+    },
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "ani",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 15,
+      "checkpoint_sha256": "576fb79d29aaa3be201f5cc71695fa3916276d5b5062613b53be82e6950f2f5a"
+    },
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "spice",
+      "method": "l2sp_selected",
+      "seed": 0,
+      "epoch": 15,
+      "checkpoint_sha256": "7959b206cb27f725a96796c56270f98eda4fe85a1879e0e54deb5bd758d30e9f"
+    },
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "spice",
+      "method": "l2sp_selected",
+      "seed": 1,
+      "epoch": 15,
+      "checkpoint_sha256": "8c3cb5340696fbb2f42c8f15d8b3a183b8bfb333ef4412bce7827766e0f0eb18"
+    },
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "spice",
+      "method": "saft_selected",
+      "seed": 0,
+      "epoch": 15,
+      "checkpoint_sha256": "79ae4fa659ae0cb8435a9e3cf1cadc902c838fb4141385c6fd655e0ed358cd61"
+    },
+    {
+      "benchmark_group": "pareto_organic_32runs",
+      "role": "transfer",
+      "architecture": "off23",
+      "functional": "spice",
+      "method": "saft_selected",
+      "seed": 1,
+      "epoch": 15,
+      "checkpoint_sha256": "bb6811300bd1cd955a656ac98225140d6bb00548d8d9cb8769f23c3d623ac113"
+    }
+  ]
+}

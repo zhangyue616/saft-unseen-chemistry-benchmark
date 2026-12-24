@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this benchmark suite or reference implementations, please cite the accompanying manuscript."
+title: "How fine-tuning erodes unseen chemistry in universal interatomic potentials"
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Yue"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-23"
+repository-code: "https://github.com/zhangyue616/saft-unseen-chemistry-benchmark"
+url: "https://github.com/zhangyue616/saft-unseen-chemistry-benchmark"

@@ -1,0 +1,72 @@
+{
+  "parent_off23": {
+    "float32_batch1": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.281296,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 4,
+      "tied_grid_minima_scans": 70,
+      "ambiguous_cross_basin_tie_scans": 66
+    },
+    "float32_batch8": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.272554,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 13,
+      "tied_grid_minima_scans": 64,
+      "ambiguous_cross_basin_tie_scans": 54
+    },
+    "float64_batch1": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.282642,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 33,
+      "tied_grid_minima_scans": 1,
+      "ambiguous_cross_basin_tie_scans": 1
+    },
+    "float64_batch8": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.282642,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 33,
+      "tied_grid_minima_scans": 1,
+      "ambiguous_cross_basin_tie_scans": 1
+    }
+  },
+  "saft_anchor_spice_s0_e75": {
+    "float32_batch1": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.27398,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 7,
+      "tied_grid_minima_scans": 69,
+      "ambiguous_cross_basin_tie_scans": 62
+    },
+    "float32_batch8": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.262029,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 19,
+      "tied_grid_minima_scans": 56,
+      "ambiguous_cross_basin_tie_scans": 45
+    },
+    "float64_batch1": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.271739,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 38,
+      "tied_grid_minima_scans": 0,
+      "ambiguous_cross_basin_tie_scans": 0
+    },
+    "float64_batch8": {
+      "n_scans": 115,
+      "barrier_mae_kcal_mol": 0.271739,
+      "scans_above_1_kcal": 2,
+      "definite_rotamer_flips": 38,
+      "tied_grid_minima_scans": 0,
+      "ambiguous_cross_basin_tie_scans": 0
+    }
+  },
+  "protocol_note": "Controlled 2x2 precision-by-batch (FP32 vs FP64 x batch=1 vs batch=8) evaluation demonstrating how ~1e-7 eV FP32 reduction ties (69 and 56 tied scans on SAFT) collapse to 0 tied scans at identical 0.271739 kcal/mol MAE in FP64.",
+  "evaluation_protocol": "Controlled 2 x 2 precision-by-batch diagnostic ({float32, float64} x {batch_size = 1, batch_size = 8}) evaluated via torch_geometric.DataLoader energy-only forward pass (compute_force=False) on CUDA. Minor ULP differences at float32_batch1 relative to Table S13 / spice_torsion_2seed_summary.json (e.g., SAFT SPICE s0 e75 MAE 0.273980 vs 0.273589 kcal/mol; 69 vs 68 tied scans) arise from energy-only (compute_force=False) versus ASE MACECalculator (compute_force=True) CUDA kernel paths."
+}

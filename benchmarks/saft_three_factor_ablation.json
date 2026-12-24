@@ -1,0 +1,689 @@
+{
+  "organic_spice_saft_noprobe": {
+    "s0": {
+      "e15": {
+        "valid_force_mae_eV_A": 0.021591,
+        "valid_energy_mae_eV_atom": 0.001679,
+        "spice_absent_force_mae_eV_A": 0.042006,
+        "spice_mixed_force_mae_eV_A": 0.022813,
+        "bitwise_check": {
+          "absent_slice_scalars": 579840,
+          "absent_slice_drifted_bits": 0,
+          "absent_e0_scalars": 6,
+          "absent_e0_drifted_bits": 0,
+          "exact_bitwise_invariance": true
+        }
+      },
+      "e75": {
+        "valid_force_mae_eV_A": 0.021152,
+        "valid_energy_mae_eV_atom": 0.001962,
+        "spice_absent_force_mae_eV_A": 0.0501,
+        "spice_mixed_force_mae_eV_A": 0.022812,
+        "bitwise_check": {
+          "absent_slice_scalars": 579840,
+          "absent_slice_drifted_bits": 0,
+          "absent_e0_scalars": 6,
+          "absent_e0_drifted_bits": 0,
+          "exact_bitwise_invariance": true
+        }
+      },
+      "e75_torsion": {
+        "n_scans": 115,
+        "n_molecules": 112,
+        "scan_barrier_mae_kcal_mol": 0.288761,
+        "scan_above_1_kcal": 3,
+        "mol_above_1_kcal": 3,
+        "mol_above_1_fraction": 0.026786,
+        "mol_definite_flips": 5,
+        "mol_mean_max_barrier_err_kcal_mol": 0.291977,
+        "scan_tied_minima_count": 68,
+        "scan_ambiguous_basin_count": 64,
+        "species_scan_mae_kcal_mol": {
+          "F": {
+            "n_scans": 30,
+            "mae_kcal_mol": 0.321276
+          },
+          "Cl": {
+            "n_scans": 20,
+            "mae_kcal_mol": 0.466841
+          },
+          "S": {
+            "n_scans": 68,
+            "mae_kcal_mol": 0.223645
+          }
+        }
+      },
+      "e75_cross_functional_ani2x": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.737022,
+        "ani2x_valid_chno_force_mae_eV_A": 0.186488,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.168947,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.194274,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.171812
+      }
+    }
+  },
+  "organic_spice_to_ani2x_cross_functional_2seed": {
+    "parent": {
+      "n_ani2x_valid_chno_frames": 400,
+      "n_ani2x_mixed_fcls_frames": 1000,
+      "ani2x_valid_chno_energy_mae_eV_atom": 0.7314,
+      "ani2x_valid_chno_force_mae_eV_A": 0.183985,
+      "ani2x_mixed_present_chno_force_mae_eV_A": 0.164821,
+      "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.170919,
+      "overall_ani2x_mixed_force_mae_eV_A": 0.165511
+    },
+    "naive": {
+      "s0": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.997983,
+        "ani2x_valid_chno_force_mae_eV_A": 0.378933,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.433349,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.731343,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.467056
+      },
+      "s1": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.994942,
+        "ani2x_valid_chno_force_mae_eV_A": 0.379306,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.434185,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.736926,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.468429
+      }
+    },
+    "wd0": {
+      "s0": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.998199,
+        "ani2x_valid_chno_force_mae_eV_A": 0.37883,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.41144,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.884572,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.464958
+      },
+      "s1": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.995131,
+        "ani2x_valid_chno_force_mae_eV_A": 0.379208,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.412011,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.888141,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.465868
+      }
+    },
+    "l2sp_selected": {
+      "s0": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 1.035646,
+        "ani2x_valid_chno_force_mae_eV_A": 0.394124,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.428945,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.922522,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.484775
+      },
+      "s1": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 1.032883,
+        "ani2x_valid_chno_force_mae_eV_A": 0.394385,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.429465,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.926554,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.485693
+      }
+    },
+    "saft_noprobe": {
+      "s0": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.737024,
+        "ani2x_valid_chno_force_mae_eV_A": 0.186488,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.168947,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.194274,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.171812
+      }
+    },
+    "saft_selected": {
+      "s0": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.733199,
+        "ani2x_valid_chno_force_mae_eV_A": 0.185173,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.166868,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.176073,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.167909
+      },
+      "s1": {
+        "n_ani2x_valid_chno_frames": 400,
+        "n_ani2x_mixed_fcls_frames": 1000,
+        "ani2x_valid_chno_energy_mae_eV_atom": 0.733006,
+        "ani2x_valid_chno_force_mae_eV_A": 0.184581,
+        "ani2x_mixed_present_chno_force_mae_eV_A": 0.166507,
+        "ani2x_mixed_absent_fcls_force_mae_eV_A": 0.175712,
+        "overall_ani2x_mixed_force_mae_eV_A": 0.167548
+      }
+    }
+  },
+  "inorganic_mp0b3_r2scan_ablations": {
+    "saft_noprobe": {
+      "s0": {
+        "e15": {
+          "valid_force_mae_eV_A": 0.17325,
+          "valid_energy_mae_eV_atom": 0.546947,
+          "heldout150_force_mae_eV_A": 0.165942,
+          "heldout150_energy_mae_eV_atom": 0.517709,
+          "absent600_force_mae_eV_A": 0.08981,
+          "mixed1000_force_mae_eV_A": 0.289504,
+          "bitwise_check": {
+            "absent_slice_scalars": 8117760,
+            "absent_slice_drifted_bits": 0,
+            "absent_e0_scalars": 84,
+            "absent_e0_drifted_bits": 0,
+            "exact_bitwise_invariance": true
+          }
+        },
+        "e75": {
+          "valid_force_mae_eV_A": 0.162541,
+          "valid_energy_mae_eV_atom": 0.221162,
+          "heldout150_force_mae_eV_A": 0.155652,
+          "heldout150_energy_mae_eV_atom": 0.217074,
+          "absent600_force_mae_eV_A": 0.094237,
+          "mixed1000_force_mae_eV_A": 0.295676,
+          "bitwise_check": {
+            "absent_slice_scalars": 8117760,
+            "absent_slice_drifted_bits": 0,
+            "absent_e0_scalars": 84,
+            "absent_e0_drifted_bits": 0,
+            "exact_bitwise_invariance": true
+          }
+        }
+      }
+    }
+  },
+  "inorganic_mp0b3_r2scan_existing_e75": {
+    "l2sp_selected_s0": {
+      "valid_force_MAE_eV_A": 0.1730419929891003,
+      "valid_energy_MAE_eV_atom": 0.26500999006004883,
+      "absent_force_MAE_eV_A": 0.10034305235200552,
+      "mixed_force_MAE_eV_A": 0.33738515393270974
+    },
+    "l2sp_selected_s1": {
+      "valid_force_MAE_eV_A": 0.17407972915476844,
+      "valid_energy_MAE_eV_atom": 0.3345828825204678,
+      "absent_force_MAE_eV_A": 0.09410769469657099,
+      "mixed_force_MAE_eV_A": 0.3250806352005033
+    },
+    "naive_s0": {
+      "valid_force_MAE_eV_A": 0.17248565064952032,
+      "valid_energy_MAE_eV_atom": 0.254882165020272,
+      "absent_force_MAE_eV_A": 0.21994836885298472,
+      "mixed_force_MAE_eV_A": 0.5081789446233043
+    },
+    "naive_s1": {
+      "valid_force_MAE_eV_A": 0.17341652571976074,
+      "valid_energy_MAE_eV_atom": 0.32282997094149524,
+      "absent_force_MAE_eV_A": 0.219905009954213,
+      "mixed_force_MAE_eV_A": 0.5075161988790781
+    },
+    "saft_selected_s0": {
+      "valid_force_MAE_eV_A": 0.1612163901058382,
+      "valid_energy_MAE_eV_atom": 0.22511314406657273,
+      "absent_force_MAE_eV_A": 0.09037736337157887,
+      "mixed_force_MAE_eV_A": 0.28302679885091186
+    },
+    "saft_selected_s1": {
+      "valid_force_MAE_eV_A": 0.16204276204406368,
+      "valid_energy_MAE_eV_atom": 0.25172489330256176,
+      "absent_force_MAE_eV_A": 0.08822170444119391,
+      "mixed_force_MAE_eV_A": 0.2789949608218544
+    },
+    "wd0_s0": {
+      "valid_force_MAE_eV_A": 0.17248161748110513,
+      "valid_energy_MAE_eV_atom": 0.2548361151560414,
+      "absent_force_MAE_eV_A": 0.0999455654316229,
+      "mixed_force_MAE_eV_A": 0.3355337790470219
+    },
+    "wd0_s1": {
+      "valid_force_MAE_eV_A": 0.1734206170257238,
+      "valid_energy_MAE_eV_atom": 0.3228181228690256,
+      "absent_force_MAE_eV_A": 0.09377201135864645,
+      "mixed_force_MAE_eV_A": 0.3238055317302518
+    },
+    "heldout150_existing": [
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "l2sp_selected",
+        "seed": 0,
+        "epoch": 75,
+        "checkpoint_sha256": "cc9b35cdeb89e69db27f99fbd89fe749b6da3a56d75b3f61276cf1132cfd11d8",
+        "backend": "cuda",
+        "raw_role": "child",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 744.1103795004794,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.2801392123805193,
+            "force_MAE_eV_A": 0.1624340492251647
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 370.0538590289178,
+            "absent_force_SAE": 306.41538150133783,
+            "energy_MAE_eV_atom": 25.369591862580137,
+            "force_MAE_eV_A": 0.13985406614849502
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 279.17918411392606,
+            "absent_force_SAE": 250.789588209349,
+            "energy_MAE_eV_atom": 10.143079773504283,
+            "force_MAE_eV_A": 0.07703619870693323
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 10063.861756658818,
+            "absent_force_SAE": 4658.106105339407,
+            "energy_MAE_eV_atom": 8.392185122839104,
+            "force_MAE_eV_A": 0.3373851539327104
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.1624340492251647,
+          "ID_energy_MAE_eV_atom": 0.2801392123805193,
+          "mixed_force_MAE_eV_A": 0.3373851539327104,
+          "absent_force_MAE_eV_A": 0.10034305235200554
+        }
+      },
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "l2sp_selected",
+        "seed": 1,
+        "epoch": 75,
+        "checkpoint_sha256": "8a43c3700f3c4b6e02a5a19c467ea31479ba24af1959497559ca6e330919a54f",
+        "backend": "cuda",
+        "raw_role": "child",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 752.5110787585274,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.3482557962254747,
+            "force_MAE_eV_A": 0.16426786264102325
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 348.3526593441686,
+            "absent_force_SAE": 286.80148669091807,
+            "energy_MAE_eV_atom": 25.23671814325878,
+            "force_MAE_eV_A": 0.13165255455184
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 261.30982330253795,
+            "absent_force_SAE": 235.77854195914026,
+            "energy_MAE_eV_atom": 10.103366409657312,
+            "force_MAE_eV_A": 0.07210535963094314
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 9696.830267395831,
+            "absent_force_SAE": 4498.1394000366945,
+            "energy_MAE_eV_atom": 8.319713831045275,
+            "force_MAE_eV_A": 0.3250806352005039
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.16426786264102325,
+          "ID_energy_MAE_eV_atom": 0.3482557962254747,
+          "mixed_force_MAE_eV_A": 0.3250806352005039,
+          "absent_force_MAE_eV_A": 0.09410769469657093
+        }
+      },
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "naive",
+        "seed": 0,
+        "epoch": 75,
+        "checkpoint_sha256": "4fb4f8ea44ea6f25e20b8ac081098a6bf6ce35bae1d181b7d90b7c9e038e9e19",
+        "backend": "cuda",
+        "raw_role": "child",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 741.6527777480778,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.26994366067960923,
+            "force_MAE_eV_A": 0.16189757209082686
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 915.1826363943377,
+            "absent_force_SAE": 799.2286144253886,
+            "energy_MAE_eV_atom": 26.628206767942466,
+            "force_MAE_eV_A": 0.345874012242758
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 472.7347414123308,
+            "absent_force_SAE": 422.1446872808626,
+            "energy_MAE_eV_atom": 11.06751194795653,
+            "force_MAE_eV_A": 0.1304455688223871
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 15158.469537539215,
+            "absent_force_SAE": 7157.004214863364,
+            "energy_MAE_eV_atom": 9.815625789646981,
+            "force_MAE_eV_A": 0.5081789378637974
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.16189757209082686,
+          "ID_energy_MAE_eV_atom": 0.26994366067960923,
+          "mixed_force_MAE_eV_A": 0.5081789378637974,
+          "absent_force_MAE_eV_A": 0.21994837055758173
+        }
+      },
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "naive",
+        "seed": 1,
+        "epoch": 75,
+        "checkpoint_sha256": "2f1f099c30b5ee24647f8b9c6e80d29169501735b4a131e27fec5886b2655fa4",
+        "backend": "cuda",
+        "raw_role": "child",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 749.381739773878,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.3358207272488899,
+            "force_MAE_eV_A": 0.16358475000521241
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 913.8608030635978,
+            "absent_force_SAE": 798.9523435544085,
+            "energy_MAE_eV_atom": 26.638765612185953,
+            "force_MAE_eV_A": 0.34537445316084575
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 472.5729663298863,
+            "absent_force_SAE": 422.18016456048485,
+            "energy_MAE_eV_atom": 11.059726685508876,
+            "force_MAE_eV_A": 0.13040092889897525
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 15138.70065699535,
+            "absent_force_SAE": 7152.973877926288,
+            "energy_MAE_eV_atom": 9.774162997433038,
+            "force_MAE_eV_A": 0.5075161975592661
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.16358475000521241,
+          "ID_energy_MAE_eV_atom": 0.3358207272488899,
+          "mixed_force_MAE_eV_A": 0.5075161975592661,
+          "absent_force_MAE_eV_A": 0.21990500776425237
+        }
+      },
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "saft_selected",
+        "seed": 0,
+        "epoch": 75,
+        "checkpoint_sha256": "264b2c96cfd178d29e9ab714159e04f337a3898eae29f8e10db37b6c1c7d4b82",
+        "backend": "cuda",
+        "raw_role": "child",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 710.7427095930169,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.2197490398132014,
+            "force_MAE_eV_A": 0.15515012215520999
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 329.97097849451404,
+            "absent_force_SAE": 274.3888032239401,
+            "energy_MAE_eV_atom": 21.969858299557654,
+            "force_MAE_eV_A": 0.12470558522090477
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 245.4287139742876,
+            "absent_force_SAE": 227.4766955784374,
+            "energy_MAE_eV_atom": 9.098770749044952,
+            "force_MAE_eV_A": 0.06772315507016766
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 8442.406382923851,
+            "absent_force_SAE": 3991.6771358070173,
+            "energy_MAE_eV_atom": 6.340658361971016,
+            "force_MAE_eV_A": 0.2830267988509119
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.15515012215520999,
+          "ID_energy_MAE_eV_atom": 0.2197490398132014,
+          "mixed_force_MAE_eV_A": 0.2830267988509119,
+          "absent_force_MAE_eV_A": 0.09037736337157887
+        }
+      },
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "saft_selected",
+        "seed": 1,
+        "epoch": 75,
+        "checkpoint_sha256": "11a2aa715cd465eef41a1b81ce3d8dba08c66a6f5104b525c05923fda395ff22",
+        "backend": "cuda",
+        "raw_role": "child",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 710.7141068413563,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.24426429932231722,
+            "force_MAE_eV_A": 0.15514387837619653
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 318.5984526614327,
+            "absent_force_SAE": 264.93373554967906,
+            "energy_MAE_eV_atom": 22.061673250288724,
+            "force_MAE_eV_A": 0.12040757848126708
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 243.25438174017333,
+            "absent_force_SAE": 224.9613892122704,
+            "energy_MAE_eV_atom": 9.114541110196177,
+            "force_MAE_eV_A": 0.0671231737693635
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 8322.140686355095,
+            "absent_force_SAE": 3947.329354599338,
+            "energy_MAE_eV_atom": 6.39367004021116,
+            "force_MAE_eV_A": 0.2789949608218544
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.15514387837619653,
+          "ID_energy_MAE_eV_atom": 0.24426429932231722,
+          "mixed_force_MAE_eV_A": 0.2789949608218544,
+          "absent_force_MAE_eV_A": 0.08822170444119384
+        }
+      },
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "wd0",
+        "seed": 0,
+        "epoch": 75,
+        "checkpoint_sha256": "7d1fbbed028dc3efba50c90d1687607b578afa58e8f41e696916cc8a6eb02128",
+        "backend": "cuda",
+        "raw_role": "wd0",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 741.7802719930646,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.26989061025028127,
+            "force_MAE_eV_A": 0.16192540318556312
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 369.3376753736797,
+            "absent_force_SAE": 306.17131749223523,
+            "energy_MAE_eV_atom": 25.353007274290874,
+            "force_MAE_eV_A": 0.13958339961212385
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 277.7596191421804,
+            "absent_force_SAE": 248.82636305440576,
+            "energy_MAE_eV_atom": 10.136519269950133,
+            "force_MAE_eV_A": 0.0766444865182617
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 10008.637005040948,
+            "absent_force_SAE": 4633.613180978517,
+            "energy_MAE_eV_atom": 8.38792350498917,
+            "force_MAE_eV_A": 0.33553377602470574
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.16192540318556312,
+          "ID_energy_MAE_eV_atom": 0.26989061025028127,
+          "mixed_force_MAE_eV_A": 0.33553377602470574,
+          "absent_force_MAE_eV_A": 0.09994555745482461
+        }
+      },
+      {
+        "architecture": "mp0b3",
+        "functional": "r2scan",
+        "method": "wd0",
+        "seed": 1,
+        "epoch": 75,
+        "checkpoint_sha256": "47a69b306df48c22b546bd6b288f32a4d47402cf8c079047e7e5e4ba88357fe5",
+        "backend": "cuda",
+        "raw_role": "wd0",
+        "splits": {
+          "heldout": {
+            "frames": 150,
+            "force_components": 4581,
+            "absent_force_components": 0,
+            "force_SAE": 749.3879812095955,
+            "absent_force_SAE": 0.0,
+            "energy_MAE_eV_atom": 0.3358076453084792,
+            "force_MAE_eV_A": 0.16358611246662202
+          },
+          "metals300": {
+            "frames": 300,
+            "force_components": 2646,
+            "absent_force_components": 2214,
+            "force_SAE": 347.44447676581655,
+            "absent_force_SAE": 286.64144450059223,
+            "energy_MAE_eV_atom": 25.222188900352474,
+            "force_MAE_eV_A": 0.13130932606417858
+          },
+          "halides300": {
+            "frames": 300,
+            "force_components": 3624,
+            "absent_force_components": 3339,
+            "force_SAE": 260.13542372026444,
+            "absent_force_SAE": 234.0745271514161,
+            "energy_MAE_eV_atom": 10.09795940298881,
+            "force_MAE_eV_A": 0.07178129793605531
+          },
+          "mixed1000": {
+            "frames": 1000,
+            "force_components": 29829,
+            "absent_force_components": 13872,
+            "force_SAE": 9658.795330268393,
+            "absent_force_SAE": 4479.69355392657,
+            "energy_MAE_eV_atom": 8.315779418868635,
+            "force_MAE_eV_A": 0.32380553589689204
+          }
+        },
+        "metrics": {
+          "ID_force_MAE_eV_A": 0.16358611246662202,
+          "ID_energy_MAE_eV_atom": 0.3358076453084792,
+          "mixed_force_MAE_eV_A": 0.32380553589689204,
+          "absent_force_MAE_eV_A": 0.09377201002197161
+        }
+      }
+    ]
+  }
+}
